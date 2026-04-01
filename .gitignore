@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+logs/stream_checkpoint/
+stream_data/
+*.pbix
